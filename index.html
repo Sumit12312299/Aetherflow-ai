@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary SEO Metadata -->
+    <title>AetherFlow AI | Autonomous Data Automation & Pipeline Orchestration</title>
+    <meta name="description" content="AetherFlow AI is a premium, autonomous data automation platform. Connect multi-source data, deploy auto-scaling pipelines, and run predictive analytics instantly." />
+    <meta name="keywords" content="AI data automation, autonomous data pipelines, predictive analytics, bento grid pricing, performance data platform, SaaS landing page" />
+    <meta name="author" content="AetherFlow" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://aetherflow-ai-speedrun.vercel.app/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://aetherflow-ai-speedrun.vercel.app/" />
+    <meta property="og:title" content="AetherFlow AI | Autonomous Data Automation Platform" />
+    <meta property="og:description" content="Connect multi-source data, deploy auto-scaling pipelines, and run predictive analytics instantly with AetherFlow AI." />
+    <meta property="og:image" content="/src/assets/colorPallet.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://aetherflow-ai-speedrun.vercel.app/" />
+    <meta property="twitter:title" content="AetherFlow AI | Autonomous Data Automation Platform" />
+    <meta property="twitter:description" content="Connect multi-source data, deploy auto-scaling pipelines, and run predictive analytics instantly with AetherFlow AI." />
+    <meta property="twitter:image" content="/src/assets/colorPallet.jpg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Import -->
+    <link rel="stylesheet" href="/src/style.css" />
+
+    <!-- Inline Loader Styling (Ensures immediate rendering before main CSS loads) -->
+    <style>
+      .page-loader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #172B36;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+        transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+      }
+      .page-loader.fade-out {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .loader-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+      }
+      .loader-logo {
+        width: 4rem;
+        height: 4rem;
+        animation: loader-pulse 1.2s infinite ease-in-out;
+      }
+      .loader-logo path {
+        fill: #FFC801;
+      }
+      .loader-bar {
+        width: 120px;
+        height: 4px;
+        background: rgba(241, 246, 244, 0.1);
+        border-radius: 2px;
+        overflow: hidden;
+        position: relative;
+      }
+      .loader-progress {
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, #FFC801, #FF9932);
+        animation: loader-slide 1s infinite linear;
+        transform-origin: left;
+      }
+      .loader-text {
+        font-family: 'JetBrains Mono', monospace;
+        color: #F1F6F4;
+        font-size: 0.85rem;
+        letter-spacing: 0.3em;
+        font-weight: 600;
+        animation: loader-glow 1.5s infinite alternate;
+      }
+      @keyframes loader-pulse {
+        0%, 100% { transform: scale(0.9); opacity: 0.8; }
+        50% { transform: scale(1.1); opacity: 1; filter: drop-shadow(0 0 15px rgba(255, 200, 1, 0.4)); }
+      }
+      @keyframes loader-slide {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+      @keyframes loader-glow {
+        from { text-shadow: 0 0 4px rgba(241, 246, 244, 0.2); }
+        to { text-shadow: 0 0 12px rgba(255, 200, 1, 0.5); }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Preloader Overlay -->
+    <div id="loader" class="page-loader" aria-hidden="true">
+      <div class="loader-content">
+        <!-- cube-16-solid.svg inline -->
+        <svg class="loader-logo" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8.372 1.349a.75.75 0 0 0-.744 0l-4.81 2.748L8 7.131l5.182-3.034zM14 5.357L8.75 8.43v6.005l4.872-2.784A.75.75 0 0 0 14 11zm-6.75 9.078V8.43L2 5.357V11c0 .27.144.518.378.651z"/>
+        </svg>
+        <div class="loader-bar">
+          <div class="loader-progress"></div>
+        </div>
+        <span class="loader-text">AETHERFLOW</span>
+      </div>
+    </div>
+
+    <!-- Header / Navigation Bar -->
+    <header class="site-header">
+      <div class="header-container container">
+        <a href="#" class="brand" aria-label="AetherFlow Home">
+          <!-- cube-16-solid.svg inline -->
+          <svg class="brand-logo" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" width="24" height="24">
+            <path d="M8.372 1.349a.75.75 0 0 0-.744 0l-4.81 2.748L8 7.131l5.182-3.034zM14 5.357L8.75 8.43v6.005l4.872-2.784A.75.75 0 0 0 14 11zm-6.75 9.078V8.43L2 5.357V11c0 .27.144.518.378.651z"/>
+          </svg>
+          <span class="brand-name">AetherFlow</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="#features" class="nav-link">Features</a></li>
+            <li><a href="#pricing" class="nav-link">Pricing</a></li>
+            <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#pricing" class="btn btn-secondary btn-sm">View Plans</a>
+          <a href="#contact" class="btn btn-primary btn-sm">Launch App</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-text-content">
+            <div class="badge-wrapper animate-item">
+              <span class="badge">
+                <span class="badge-dot"></span> Autonomous Data Operations
+              </span>
+            </div>
+            <h1 class="hero-title animate-item">
+              Automate your data pipeline with <span class="highlight">Autonomous AI</span>
+            </h1>
+            <p class="hero-description animate-item">
+              AetherFlow connects to your databases, streams multi-source events, and orchestrates workflows with sub-millisecond precision. Zero manual configuration, full performance isolation.
+            </p>
+            <div class="hero-cta-group animate-item">
+              <a href="#pricing" class="btn btn-primary btn-lg">Start Free Trial</a>
+              <a href="#features" class="btn btn-secondary btn-lg">Explore Features</a>
+            </div>
+            
+            <div class="hero-stats animate-item">
+              <div class="stat-item">
+                <span class="stat-number">10M+</span>
+                <span class="stat-label">Events/sec</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">&lt; 1ms</span>
+                <span class="stat-label">Latencies</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">99.99%</span>
+                <span class="stat-label">Uptime SLA</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual animate-item">
+            <div class="terminal-mockup">
+              <div class="terminal-header">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+                <span class="terminal-title">aetherflow-daemon.sh</span>
+              </div>
+              <div class="terminal-body" id="terminal-body">
+                <div class="terminal-line"><span class="t-accent">[SYSTEM]</span> Initializing AetherFlow Core...</div>
+                <div class="terminal-line"><span class="t-success">[OK]</span> Connected to PostgreSQL, Snowflake, and Apache Kafka.</div>
+                <div class="terminal-line"><span class="t-accent">[AI-ENGINE]</span> Analysing database schemas...</div>
+                <div class="terminal-line"><span class="t-warning">[WARN]</span> Bottleneck detected in Kafka topic 'user-clicks' (Partition 4).</div>
+                <div class="terminal-line"><span class="t-success">[RESOLVED]</span> Spin up dynamic worker cluster. Scaling event processed in 14ms.</div>
+                <div class="terminal-line"><span class="t-info">[INFO]</span> Throughput: 142,488 events/sec | CPU: 12.4% | Memory: 1.8GB</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bento-to-Accordion Features Section -->
+      <section class="features-section" id="features">
+        <div class="container">
+          <div class="section-header text-center">
+            <h2 class="section-title">Engineered for speed, built for scale</h2>
+            <p class="section-subtitle">Experience a platform engineered from scratch to isolate work, accelerate pipeline deployments, and automate insight generation.</p>
+          </div>
+
+          <!-- Desktop Bento Grid (Hidden on Mobile) -->
+          <div class="bento-grid" id="desktop-bento" aria-label="Key Features Grid">
+            <!-- Bento Card 1 -->
+            <div class="bento-card col-span-2 row-span-1 active" data-index="0" tabindex="0">
+              <div class="bento-card-bg-glow"></div>
+              <div class="bento-card-header">
+                <div class="icon-wrapper">
+                  <!-- cog-8-tooth.svg inline -->
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor">
+                    <g stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                      <path d="M10.343 3.94c.09-.542.56-.94 1.11-.94h1.093c.55 0 1.02.398 1.11.94l.149.894c.07.424.384.764.78.93c.398.164.855.142 1.205-.108l.737-.527a1.125 1.125 0 0 1 1.45.12l.773.774c.39.389.44 1.002.12 1.45l-.527.737c-.25.35-.272.806-.107 1.204c.165.397.505.71.93.78l.893.15c.543.09.94.56.94 1.109v1.094c0 .55-.397 1.02-.94 1.11l-.893.149c-.425.07-.765.383-.93.78c-.165.398-.143.854.107 1.204l.527.738c.32.447.269 1.06-.12 1.45l-.774.773a1.125 1.125 0 0 1-1.449.12l-.738-.527c-.35-.25-.806-.272-1.203-.107c-.397.165-.71.505-.781.929l-.149.894c-.09.542-.56.94-1.11.94h-1.094c-.55 0-1.019-.398-1.11-.94l-.148-.894c-.071-.424-.384-.764-.781-.93c-.398-.164-.854-.142-1.204.108l-.738.527c-.447.32-1.06.269-1.45-.12l-.773-.774a1.125 1.125 0 0 1-.12-1.45l.527-.737c.25-.35.273-.806.108-1.204c-.165-.397-.505-.71-.93-.78l-.894-.15c-.542-.09-.94-.56-.94-1.109v-1.094c0-.55.398-1.02.94-1.11l.894-.149c.424-.07.765-.383.93-.78c.165-.398.143-.854-.107-1.204l-.527-.738a1.125 1.125 0 0 1 .12-1.45l.773-.773a1.125 1.125 0 0 1 1.45-.12l.737.527c.35.25.807.272 1.204.107c.397-.165.71-.505.78-.929l.15-.894Z"/>
+                      <path d="M15 12a3 3 0 1 1-6 0a3 3 0 0 1 6 0Z"/>
+                    </g>
+                  </svg>
+                </div>
+                <h3 class="bento-card-title">AI Pipeline Auto-Orchestration</h3>
+              </div>
+              <div class="bento-card-body">
+                <p>Deploy multi-stage ETL and streaming pipelines automatically without writing pipelines from scratch. AetherFlow’s self-healing compiler optimizes data transforms dynamically.</p>
+                <!-- Interactive element showing dynamic mapping visual -->
+                <div class="card-visual visual-pipeline">
+                  <div class="node active">Kafka</div>
+                  <div class="flow-line active"></div>
+                  <div class="node pulse">AI Engine</div>
+                  <div class="flow-line active"></div>
+                  <div class="node">Snowflake</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bento Card 2 -->
+            <div class="bento-card col-span-1 row-span-1" data-index="1" tabindex="0">
+              <div class="bento-card-bg-glow"></div>
+              <div class="bento-card-header">
+                <div class="icon-wrapper">
+                  <!-- arrow-trending-up.svg inline -->
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 0 1 5.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941"/>
+                  </svg>
+                </div>
+                <h3 class="bento-card-title">Real-time Predictive Analytics</h3>
+              </div>
+              <div class="bento-card-body">
+                <p>Track metrics, forecast volumes, and receive anomalies alerts before they happen with native anomaly detection algorithms.</p>
+                <div class="card-visual visual-chart">
+                  <svg viewBox="0 0 100 40" class="mini-chart">
+                    <path d="M 0 35 Q 20 20 40 28 T 80 5 T 100 2" fill="none" stroke="#FFC801" stroke-width="2" />
+                    <circle cx="80" cy="5" r="3" fill="#FF9932" />
+                    <line x1="80" y1="5" x2="80" y2="40" stroke="rgba(241,246,244,0.15)" stroke-dasharray="2,2" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bento Card 3 -->
+            <div class="bento-card col-span-1 row-span-1" data-index="2" tabindex="0">
+              <div class="bento-card-bg-glow"></div>
+              <div class="bento-card-header">
+                <div class="icon-wrapper">
+                  <!-- link.svg inline -->
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244"/>
+                  </svg>
+                </div>
+                <h3 class="bento-card-title">Universal Connectors</h3>
+              </div>
+              <div class="bento-card-body">
+                <p>Connect over 150+ sources, from operational SQL clusters to cloud platforms and log streams, in less than two clicks.</p>
+                <div class="card-visual visual-connectors">
+                  <div class="conn-dot"></div>
+                  <div class="conn-dot"></div>
+                  <div class="conn-dot central"></div>
+                  <div class="conn-dot"></div>
+                  <div class="conn-dot"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bento Card 4 -->
+            <div class="bento-card col-span-2 row-span-1" data-index="3" tabindex="0">
+              <div class="bento-card-bg-glow"></div>
+              <div class="bento-card-header">
+                <div class="icon-wrapper">
+                  <!-- chart-pie.svg inline -->
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor">
+                    <g stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                      <path d="M10.5 6a7.5 7.5 0 1 0 7.5 7.5h-7.5V6Z"/>
+                      <path d="M13.5 10.5H21A7.5 7.5 0 0 0 13.5 3v7.5Z"/>
+                    </g>
+                  </svg>
+                </div>
+                <h3 class="bento-card-title">Deep Behavioral Insights</h3>
+              </div>
+              <div class="bento-card-body">
+                <p>Discover unseen user flow patterns. Our semantic parser tracks application interactions, maps them to database records, and charts conversions recursively.</p>
+                <div class="card-visual visual-insight">
+                  <div class="progress-ring-container">
+                    <svg class="progress-ring" width="60" height="60">
+                      <circle class="progress-ring-circle-bg" stroke="rgba(241,246,244,0.1)" stroke-width="4" fill="transparent" r="24" cx="30" cy="30"/>
+                      <circle class="progress-ring-circle" stroke="#FFC801" stroke-width="4" stroke-dasharray="150" stroke-dashoffset="40" fill="transparent" r="24" cx="30" cy="30"/>
+                    </svg>
+                    <span class="progress-value">72%</span>
+                  </div>
+                  <div class="insight-labels">
+                    <div class="label-row"><span class="color-indicator" style="background:#FFC801"></span>Automated Flows</div>
+                    <div class="label-row"><span class="color-indicator" style="background:rgba(241,246,244,0.2)"></span>Manual Checks</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile Accordion (Hidden on Desktop) -->
+          <div class="accordion-list" id="mobile-accordion" aria-label="Key Features Accordion">
+            <!-- Accordion Item 1 -->
+            <div class="accordion-item" data-index="0">
+              <button class="accordion-trigger" aria-expanded="true">
+                <span class="trigger-title">
+                  <svg class="trigger-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor">
+                    <g stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                      <path d="M10.343 3.94c.09-.542.56-.94 1.11-.94h1.093c.55 0 1.02.398 1.11.94l.149.894c.07.424.384.764.78.93c.398.164.855.142 1.205-.108l.737-.527a1.125 1.125 0 0 1 1.45.12l.773.774c.39.389.44 1.002.12 1.45l-.527.737c-.25.35-.272.806-.107 1.204c.165.397.505.71.93.78l.893.15c.543.09.94.56.94 1.109v1.094c0 .55-.397 1.02-.94 1.11l-.893.149c-.425.07-.765.383-.93.78c-.165.398-.143.854.107 1.204l.527.738c.32.447.269 1.06-.12 1.45l-.774.773a1.125 1.125 0 0 1-1.449.12l-.738-.527c-.35-.25-.806-.272-1.203-.107c-.397.165-.71.505-.781.929l-.149.894c-.09.542-.56.94-1.11.94h-1.094c-.55 0-1.019-.398-1.11-.94l-.148-.894c-.071-.424-.384-.764-.781-.93c-.398-.164-.854-.142-1.204.108l-.738.527c-.447.32-1.06.269-1.45-.12l-.773-.774a1.125 1.125 0 0 1-.12-1.45l.527-.737c.25-.35.273-.806.108-1.204c-.165-.397-.505-.71-.93-.78l-.894-.15c-.542-.09-.94-.56-.94-1.109v-1.094c0-.55.398-1.02.94-1.11l.894-.149c.424-.07.765-.383.93-.78c.165-.398.143-.854-.107-1.204l-.527-.738a1.125 1.125 0 0 1 .12-1.45l.773-.773a1.125 1.125 0 0 1 1.45-.12l.737.527c.35.25.807.272 1.204.107c.397-.165.71-.505.78-.929l.15-.894Z"/>
+                      <path d="M15 12a3 3 0 1 1-6 0a3 3 0 0 1 6 0Z"/>
+                    </g>
+                  </svg>
+                  AI Pipeline Auto-Orchestration
+                </span>
+                <!-- chevron-down.svg -->
+                <svg class="chevron-arrow" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="16" height="16">
+                  <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m19.5 8.25l-7.5 7.5l-7.5-7.5"/>
+                </svg>
+              </button>
+              <div class="accordion-content">
+                <p>Deploy multi-stage ETL and streaming pipelines automatically without writing pipelines from scratch. AetherFlow’s self-healing compiler optimizes data transforms dynamically.</p>
+              </div>
+            </div>
+
+            <!-- Accordion Item 2 -->
+            <div class="accordion-item" data-index="1">
+              <button class="accordion-trigger" aria-expanded="false">
+                <span class="trigger-title">
+                  <svg class="trigger-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 0 1 5.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941"/>
+                  </svg>
+                  Real-time Predictive Analytics
+                </span>
+                <svg class="chevron-arrow" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="16" height="16">
+                  <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m19.5 8.25l-7.5 7.5l-7.5-7.5"/>
+                </svg>
+              </button>
+              <div class="accordion-content">
+                <p>Track metrics, forecast volumes, and receive anomalies alerts before they happen with native anomaly detection algorithms.</p>
+              </div>
+            </div>
+
+            <!-- Accordion Item 3 -->
+            <div class="accordion-item" data-index="2">
+              <button class="accordion-trigger" aria-expanded="false">
+                <span class="trigger-title">
+                  <svg class="trigger-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244"/>
+                  </svg>
+                  Universal Connectors
+                </span>
+                <svg class="chevron-arrow" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="16" height="16">
+                  <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m19.5 8.25l-7.5 7.5l-7.5-7.5"/>
+                </svg>
+              </button>
+              <div class="accordion-content">
+                <p>Connect over 150+ sources, from operational SQL clusters to cloud platforms and log streams, in less than two clicks.</p>
+              </div>
+            </div>
+
+            <!-- Accordion Item 4 -->
+            <div class="accordion-item" data-index="3">
+              <button class="accordion-trigger" aria-expanded="false">
+                <span class="trigger-title">
+                  <svg class="trigger-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor">
+                    <g stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                      <path d="M10.5 6a7.5 7.5 0 1 0 7.5 7.5h-7.5V6Z"/>
+                      <path d="M13.5 10.5H21A7.5 7.5 0 0 0 13.5 3v7.5Z"/>
+                    </g>
+                  </svg>
+                  Deep Behavioral Insights
+                </span>
+                <svg class="chevron-arrow" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="16" height="16">
+                  <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m19.5 8.25l-7.5 7.5l-7.5-7.5"/>
+                </svg>
+              </button>
+              <div class="accordion-content">
+                <p>Discover unseen user flow patterns. Our semantic parser tracks application interactions, maps them to database records, and charts conversions recursively.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Tier Section -->
+      <section class="pricing-section" id="pricing">
+        <div class="container">
+          <div class="section-header text-center">
+            <h2 class="section-title">Transparent pricing for every scale</h2>
+            <p class="section-subtitle">Choose the perfect plan for your business. Switch currencies or cycle periods with isolated state performance.</p>
+          </div>
+
+          <!-- Isolated State Pricing Switchers -->
+          <div class="pricing-switchers">
+            <!-- Billing Cycle Switcher -->
+            <div class="billing-toggle-container">
+              <span class="toggle-label active" id="label-monthly">Monthly</span>
+              <button class="toggle-switch-btn" id="billing-cycle-toggle" aria-label="Toggle Billing Cycle" aria-checked="false" role="switch">
+                <span class="toggle-slider"></span>
+              </button>
+              <span class="toggle-label" id="label-annual">
+                Annually 
+                <span class="discount-badge">Save 20%</span>
+              </span>
+            </div>
+
+            <!-- Currency Switcher Dropdown -->
+            <div class="currency-selector-container">
+              <label for="currency-select" class="currency-label">Region:</label>
+              <div class="custom-select-wrapper">
+                <select id="currency-select" aria-label="Select Pricing Currency">
+                  <option value="USD" selected>USD ($)</option>
+                  <option value="INR">INR (₹)</option>
+                  <option value="EUR">EUR (€)</option>
+                </select>
+                <!-- chevron-down.svg -->
+                <svg class="select-arrow" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="16" height="16">
+                  <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m19.5 8.25l-7.5 7.5l-7.5-7.5"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pricing Grid -->
+          <div class="pricing-grid">
+            <!-- Starter Card -->
+            <div class="pricing-card">
+              <div class="card-header">
+                <span class="tier-name">Starter</span>
+                <p class="tier-desc">Ideal for small projects and initial AI validation.</p>
+                <div class="price-container">
+                  <span class="price-val" id="price-starter">$19</span>
+                  <span class="price-period">/ month</span>
+                </div>
+              </div>
+              <ul class="tier-features" role="list">
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  Up to 100k events/month
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  3 universal connectors
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  1-day log retention
+                </li>
+                <li class="muted">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="rgba(241,246,244,0.2)" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  Predictive analytics alerting
+                </li>
+              </ul>
+              <div class="card-footer">
+                <a href="#contact" class="btn btn-secondary btn-full">Choose Starter</a>
+              </div>
+            </div>
+
+            <!-- Pro Card (Recommended) -->
+            <div class="pricing-card recommended">
+              <div class="card-glow"></div>
+              <div class="recommended-badge">Most Popular</div>
+              <div class="card-header">
+                <span class="tier-name">Professional</span>
+                <p class="tier-desc">Designed for scaling applications and production environments.</p>
+                <div class="price-container">
+                  <span class="price-val" id="price-pro">$79</span>
+                  <span class="price-period">/ month</span>
+                </div>
+              </div>
+              <ul class="tier-features" role="list">
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  Up to 5M events/month
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  Unlimited connectors
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  14-day log retention
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  Predictive analytics alerting
+                </li>
+              </ul>
+              <div class="card-footer">
+                <a href="#contact" class="btn btn-primary btn-full">Choose Professional</a>
+              </div>
+            </div>
+
+            <!-- Enterprise Card -->
+            <div class="pricing-card">
+              <div class="card-header">
+                <span class="tier-name">Enterprise</span>
+                <p class="tier-desc">For high-throughput requirements and strict custom SLAs.</p>
+                <div class="price-container">
+                  <span class="price-val" id="price-enterprise">$199</span>
+                  <span class="price-period">/ month</span>
+                </div>
+              </div>
+              <ul class="tier-features" role="list">
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  Unlimited event throughput
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  Dedicated warehouse sync
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  Custom retention policies
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#FFC801" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+                  Dedicated support & 99.99% SLA
+                </li>
+              </ul>
+              <div class="card-footer">
+                <a href="#contact" class="btn btn-secondary btn-full">Contact Sales</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials / Social Proof Section -->
+      <section class="testimonials-section" id="testimonials">
+        <div class="container">
+          <div class="section-header text-center">
+            <h2 class="section-title">Trusted by elite engineering teams</h2>
+            <p class="section-subtitle">See how developers scale their data operations without operational overhead.</p>
+          </div>
+
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <p class="quote">"AetherFlow AI allowed us to migrate all our ETL jobs in three days. We scaled up to 12M events per second with zero data drops. Truly revolutionary."</p>
+              <div class="author-info">
+                <span class="author-name">Alex Rivera</span>
+                <span class="author-title">VP of Data Engineering, Synthetix</span>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p class="quote">"The state-isolated currency and performance-tuned interface mirrors our values of extreme technical efficiency. Our pipeline scaling problems are solved."</p>
+              <div class="author-info">
+                <span class="author-name">Marcus Vance</span>
+                <span class="author-title">CTO, CloudPulse</span>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p class="quote">"Predictive alerts helped us intercept schema anomalies three times this month before they broke downstream dashboards. Recommended."</p>
+              <div class="author-info">
+                <span class="author-name">Elena Rostova</span>
+                <span class="author-title">Principal Data Scientist, ApexMetrics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="#" class="brand">
+            <svg class="brand-logo" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+              <path d="M8.372 1.349a.75.75 0 0 0-.744 0l-4.81 2.748L8 7.131l5.182-3.034zM14 5.357L8.75 8.43v6.005l4.872-2.784A.75.75 0 0 0 14 11zm-6.75 9.078V8.43L2 5.357V11c0 .27.144.518.378.651z"/>
+            </svg>
+            <span class="brand-name">AetherFlow</span>
+          </a>
+          <p class="footer-desc">Next-generation autonomous AI data automation platform.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter">Twitter</a>
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="Discord">Discord</a>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <span class="footer-col-title">Product</span>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#">SLA & Security</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <span class="footer-col-title">Resources</span>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">System Status</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter-col" id="contact">
+          <span class="footer-col-title">Stay Updated</span>
+          <p class="newsletter-desc">Subscribe for technical releases, performance benchmarks, and platform news.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+            <input type="email" placeholder="enter your email..." aria-label="Newsletter email input" required />
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="container footer-bottom">
+        <p>&copy; 2026 AetherFlow AI Inc. All rights reserved. Strict performance isolation certified.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS Entry Point -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
